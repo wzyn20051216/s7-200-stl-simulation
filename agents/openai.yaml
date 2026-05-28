@@ -1,0 +1,3 @@
+display_name: S7-200 STL Simulation
+short_description: S7-200 STL/AWL import and simulation
+default_prompt: Use this skill to convert an S7-200 ladder/PDF program to STL/AWL, produce clearly labelled PDF, Micro/WIN, and simulator versions, then verify CPU configuration, import route, RUN status, and observed simulation behavior.
