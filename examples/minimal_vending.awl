@@ -1,0 +1,30 @@
+ORGANIZATION_BLOCK MAIN:OB1
+TITLE=Minimal vending fixture
+BEGIN
+
+Network 1
+LD     SM0.1
+MOVW   0, VW0
+MOVW   0, VW2
+MOVW   0, VW4
+MOVW   250, VW6
+
+Network 2
+LD     I0.0
+EU
++I     500, VW0
++I     500, VW4
+
+Network 3
+LDW>=  VW4, VW6
+=      Q0.0
+
+Network 4
+LD     I0.1
+ED
+A      Q0.0
+-I     VW6, VW4
++I     VW6, VW2
+=      Q1.0
+
+END_ORGANIZATION_BLOCK

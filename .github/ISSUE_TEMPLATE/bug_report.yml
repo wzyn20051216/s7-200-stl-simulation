@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a simulator, Micro/WIN, or skill workflow problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+    validations:
+      required: true
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU and modules
+      placeholder: "Example: CPU224 + EM223 8 I / 8 Q, or inferred from I/O usage"
+  - type: dropdown
+    id: import-route
+    attributes:
+      label: Import route
+      options:
+        - Paste Program Block (OB1)
+        - Load Program (AWL file)
+        - Step 7 Micro/WIN import
+        - Other
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error or observed behavior
+      placeholder: "Example: Instruction : LL, /I not executable, Q0 row does not match expected lamps"
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Minimal AWL/STL snippet
+      render: stl
