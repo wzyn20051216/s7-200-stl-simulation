@@ -9,3 +9,8 @@ tmp/
 *.bak
 *.zip
 *.7z
+*.exe
+*.dll
+*.msi
+*.iso
+*.rar

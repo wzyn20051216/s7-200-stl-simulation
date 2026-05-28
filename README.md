@@ -44,6 +44,40 @@ git clone https://github.com/wzyn20051216/s7-200-stl-simulation.git "$env:CODEX_
 
 Restart Codex or reload skills after installation.
 
+## Simulator Software
+
+This repository does not bundle Siemens Step 7 Micro/WIN, S7_200 Simulation, or third-party simulator executables.
+
+Reasons:
+
+- The simulator and vendor tools may be proprietary or redistributed under unclear terms.
+- Uploading unknown-license `.exe`, `.dll`, or `.zip` files can put the project and users at risk.
+- A clean open-source repository should keep code, workflow, checks, and documentation separate from software whose redistribution rights are unknown.
+
+Bring your own legally obtained simulator, then record the local path in your project notes. For old Chinese S7_200 Simulation workflows, this skill is designed to work best with:
+
+```text
+S7_200 Simulation / S7_200 Chinese localized simulator
+Step 7 Micro/WIN V4.0 STL view
+```
+
+If you maintain a classroom/internal fork and you have confirmed redistribution rights, publish simulator binaries through GitHub Releases instead of committing them into git history. Include:
+
+- original source/vendor page
+- license or redistribution permission
+- version
+- SHA256 checksum
+- a short note explaining whether the binary is official, localized, mirrored, or modified
+
+Suggested local project note format:
+
+```text
+Simulator: S7_200 Simulation Chinese localized build
+Path: <local path only, do not commit personal paths>
+SHA256: <hash>
+Redistribution: not included in this repository; user-provided tool
+```
+
 ## Typical Workflow
 
 1. Read source truth first: PDF, Word, screenshots, I/O table, old AWL, or simulator errors.
@@ -99,6 +133,7 @@ This is not a PLC compiler. It is a fast preflight tool to catch common coursewo
 ├── CONTRIBUTING.md
 ├── CHANGELOG.md
 ├── SECURITY.md
+├── docs/simulator-software.md        # Binary distribution and setup policy
 └── LICENSE
 ```
 
